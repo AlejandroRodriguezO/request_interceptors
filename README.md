@@ -18,16 +18,19 @@ you add them.
 
 ## Installation
 
-Use Dart 3.5 or later. For a checkout of this package, add a path dependency to
-your app and run `dart pub get` or `flutter pub get`.
+Use Dart 3.5 or later. Add `request_interceptors` from pub.dev.
+
+```sh
+dart pub add request_interceptors
+```
+
+For a Flutter app, use `flutter pub add request_interceptors`. Either command
+adds a hosted dependency to your `pubspec.yaml`.
 
 ```yaml
 dependencies:
-  request_interceptors:
-    path: ../request_interceptors
+  request_interceptors: ^0.1.0
 ```
-
-Replace the path with the location of your checkout.
 
 ## Run the example
 
