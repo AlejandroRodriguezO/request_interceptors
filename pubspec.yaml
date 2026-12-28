@@ -2,7 +2,7 @@ name: request_interceptors
 description: >-
   Interceptors to add to your Dio client or GraphQL link: auth refresh, caching,
   deduplication, circuit breaking, retries, timeouts, and logging.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/AlejandroRodriguezO/request_interceptors
 
 topics:

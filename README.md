@@ -29,7 +29,7 @@ adds a hosted dependency to your `pubspec.yaml`.
 
 ```yaml
 dependencies:
-  request_interceptors: ^0.1.0
+  request_interceptors: ^0.1.1
 ```
 
 ## Run the example

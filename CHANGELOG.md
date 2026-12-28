@@ -1,3 +1,7 @@
+## 0.1.1
+
+- Document installation from pub.dev for Dart and Flutter apps.
+
 ## 0.1.0
 
 - Add interceptors for Dio and GraphQL links. Includes authentication refresh,
