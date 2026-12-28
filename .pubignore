@@ -1,0 +1,7 @@
+.dart_tool/
+pubspec.lock
+coverage/
+doc/api/
+.DS_Store
+.github/
+test/
